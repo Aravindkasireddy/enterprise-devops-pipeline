@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "🚀 Hello from Enterprise DevOps Pipeline on AWS!"
+    return "🚀 Hello from Enterprise DevOps >> Pipeline on AWS!"
 
 @app.route('/health')
 def health():
